@@ -1,0 +1,44 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/note_background"
+    android:padding="12dp"
+    android:layout_margin="6dp">
+
+    <!-- Menu icon on top-right -->
+    <ImageView
+        android:id="@+id/notemenu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/baseline_more_vert_24"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentTop="true"
+        android:contentDescription="Menu"
+        app:tint="#fff" />
+
+    <!-- Note title -->
+    <TextView
+        android:id="@+id/viewnotetitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Note Title"
+        android:textColor="#fff"
+        android:textSize="18sp"
+        android:layout_alignParentStart="true"
+        android:layout_toStartOf="@id/notemenu"
+        android:layout_marginEnd="8dp" />
+
+    <!-- Note content -->
+    <TextView
+        android:id="@+id/viewnotecontent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Note Content"
+        android:textColor="#ccc"
+        android:textSize="14sp"
+        android:layout_below="@id/viewnotetitle"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="4dp" />
+</RelativeLayout>
